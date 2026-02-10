@@ -21,6 +21,4 @@
 ---
 
 ### ⚡ Quick Links
-* [Return to Repo Code](https://github.com/yourusername/ayurvardan)
-* [Report a Bug](https://github.com/yourusername/ayurvardan/issues)
-* [Meet the Developer](https://github.com/yourusername)
+* [Meet the Developer](https://github.com/DeepanshuKumar09)
